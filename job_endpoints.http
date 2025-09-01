@@ -1,0 +1,33 @@
+### Create a new job
+
+POST http://localhost:8080/api/jobs
+
+Content-Type: application/json
+
+
+
+{
+  "title": "devops Engineer",
+  "company": "TechCorp",
+  "description": "Develop and maintain software pipelines.",
+    "location": "New York",
+}
+
+
+
+### Get all jobs
+GET http://localhost:8080/api/jobs
+
+### Get a job by ID
+GET http://localhost:8080/api/jobs/1
+
+### Delete a job by ID
+DELETE http://localhost:8080/api/jobs/1
+
+### Find jobs by title
+GET http://localhost:8080/api/jobs?title=Engineer
+
+### Find jobs by location
+GET http://localhost:8080/api/jobs?location=New York
+
+
